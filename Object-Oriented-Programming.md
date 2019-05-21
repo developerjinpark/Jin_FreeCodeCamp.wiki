@@ -59,7 +59,7 @@ function Bird(name, color) {
 Bird.protopyt.numLegs = 2;  // Changing the prototype to a new object
 // Now all instances of Bird have the numLegs property.
 
-console.log(duck.numLegs); // prints 2
+console.log(duck.numLegs);   // prints 2
 console.log(canary.numLegs); // prints 2
 ```
 
@@ -68,12 +68,12 @@ Since all instances automatically have the properties on the prototype, think of
 Note that the prototype for duck and canary is part of the Bird constructor as Bird.prototype. Nearly every object in JavaScript has a prototype property which is part of the constructor function that created it.
 
 ```javascript
-console.log(duck.hasOwnProperty(‘name’)); // true
-console.log(duck.hasOwnProperty(‘numLegs’)); // false
-console.log(duck.hasOwnProperty(‘prototype’)); // false
-console.log(Bird.hasOwnProperty(‘numLegs’)); // false
-console.log(Bird.hasOwnProperty(‘prototype’)); // true
-console.log(Bird.prototype.hasOwnProperty(‘numLegs’)); // true
+console.log(duck.hasOwnProperty(‘name’));               // true
+console.log(duck.hasOwnProperty(‘numLegs’));            // false
+console.log(duck.hasOwnProperty(‘prototype’));          // false
+console.log(Bird.hasOwnProperty(‘numLegs’));            // false
+console.log(Bird.hasOwnProperty(‘prototype’));          // true
+console.log(Bird.prototype.hasOwnProperty(‘numLegs’));  // true
 ```
 
 # Object Oriented Programming: Understand the Constructor Property
@@ -189,7 +189,7 @@ Animal.prototype.eat = function() { console.log("nom nom nom"); };
 function Dog() { }
 Dog.prototype = Object.create(Animal.prototype);
 
-let b = new Dog();			// defined b before setting Dog.prototype as an object
+let b = new Dog();		// defined b before setting Dog.prototype as an object
 console.log(b.constructor);	// return function Animal() {}
 Dog.prototype = {
     constructor: Dog,
@@ -197,11 +197,11 @@ Dog.prototype = {
         console.log('Woof!');
     }
 };
-let c = new Dog();			// defined c after setting Dog.prototype as an object
+let c = new Dog();		// defined c after setting Dog.prototype as an object
 console.log(b.constructor);	// return function Animal() {}, constructor is not changed
 console.log(c.constructor);	// return function Dog() {}
-b.speak();				// speak is undefined
-c.speak();				// return Woof!
+b.speak();			// speak is undefined
+c.speak();			// return Woof!
 
 function Bird() { }
 Bird.prototype = Object.create(Animal.prototype);
@@ -216,8 +216,8 @@ let e = new Bird();		// defined e after setting value of Bird.prototype
 console.log(d.constructor);	// return function Bird() {}, constructor is changed, so speak 
 // function is working
 console.log(e.constructor);	// return function Bird() {}
-d.speak();				// return cheep cheep!
-e.speak();				// return cheep cheep!
+d.speak();			// return cheep cheep!
+e.speak();			// return cheep cheep!
 ```
 
 # Object Oriented Programming: Use a Mixin to Add Common Behavior Between Unrelated Objects
