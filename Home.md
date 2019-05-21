@@ -11,16 +11,27 @@ I will try to keep it updated when I complete each section of FreeCodeCamp. I wi
 [Github](https://github.com/JinPark1504) | [FreeCodeCamp](https://www.freecodecamp.org/jin_programmer) | [CodePen](https://codepen.io/Jin-programmer/) | [LinkedIn](https://www.linkedin.com/in/jungjin-park-b3a67b163/)
 
 ## Responsive Web Design Certification
-**It will be updated soon.
+
+It will be updated soon.
 
 ## JavaScript Algorithms And Data Structures Certification
+
 1. [Basic JavaScript](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/Basic-JavaScript)
+
 2. [ES6 (ECMAScript 6, released in 2015)](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/ES6)
+
 3. [Regular Expression](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/Regular-Expression)
+
 4. [Debugging](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/Debugging)
+
 5. [Basic Data Structures](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/Basic-Data-Structures)
+
 6. [Basic Algorithm Scripting](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/Basic-Algorithm-Scripting)
+
 7. [Object Oriented Programming](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/Object-Oriented-Programming)
+
 8. [Functional Programming](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/Functional-Programming)
+
 9. [Intermediate Algorithm Scripting](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/Intermediate-Algorithm-Scripting)
+
 10. [JavaScript Algorithms and Data Structures Projects](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/JavaScript-Algorithms-and-Data-Structures-Projects)
