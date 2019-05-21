@@ -54,7 +54,7 @@ Inside a character set, you can define a range of characters to match using a hy
 
 For example, to match lowercase letters a through e you would use `[a-e]`.
 
-# Regular Expressions: Match Single Characters Not Specified `[^]`
+# Regular Expressions: Match Single Characters Not Specified `[^ ]`
 
 To create a negated character set, you place a caret character `^` after the opening bracket and before the characters you do not want to match.
 
@@ -82,8 +82,8 @@ let gPhrase = "gut feeling";
 let oPhrase = "over the moon";
 let goRegex = /go*/;
 soccerWord.match(goRegex); // Returns ["goooooooo"]
-gPhrase.match(goRegex); // Returns ["g"]
-oPhrase.match(goRegex); // Returns null
+gPhrase.match(goRegex);    // Returns ["g"]
+oPhrase.match(goRegex);    // Returns null
 ```
 
 # Regular Expressions: Find Characters with Lazy Matching `*?`
@@ -185,12 +185,15 @@ There are two kinds of lookaheads: positive lookahead and negative lookahead.
 
 A positive lookahead will matches at a position where the pattern inside the lookahead can be matched. Matches only the position. It does not consume any characters or expand the match. A positive lookahead is used as `?=...`
 
+Example: /t(?=s)/ matches the second t in streets.
+
 On the other hand, a negative lookahead will look to make sure the element in the search pattern is not there. A negative lookahead is used as `?!...` where the `...` is the pattern that you do not want to be there. The rest of the pattern is returned if the negative lookahead part is not present.
+
+Example: t(?!s) matches the first t in streets.
 
 For example, here is a (naively) simple password checker that looks for greater than 5 characters long and have two consecutive digits:
 
 ```javascript
-let sampleWord = "astronaut";
 let pwRegex = /(?=\w{5,})(?=\D*\d{2})/; 
 console.log(pwRegex.test("astronaut"));  // return false
 console.log(pwRegex.test("pass112"));    // return true
