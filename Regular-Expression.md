@@ -189,7 +189,7 @@ Example: /t(?=s)/ matches the second t in streets.
 
 On the other hand, a negative lookahead will look to make sure the element in the search pattern is not there. A negative lookahead is used as `?!...` where the `...` is the pattern that you do not want to be there. The rest of the pattern is returned if the negative lookahead part is not present.
 
-Example: t(?!s) matches the first t in streets.
+Example: /t(?!s)/ matches the first t in streets.
 
 For example, here is a (naively) simple password checker that looks for greater than 5 characters long and have two consecutive digits:
 
