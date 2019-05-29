@@ -45,3 +45,5 @@ It will be updated soon.
 3. [Sass](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/Sass)
 
 4. [React](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/React)
+
+5. [Redux](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/Redux)
