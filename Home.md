@@ -47,3 +47,5 @@ It will be updated soon.
 4. [React](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/React)
 
 5. [Redux](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/Redux)
+
+6. [React and Redux](https://github.com/JinPark1504/Jin_FreeCodeCamp/wiki/ReactRedux)
